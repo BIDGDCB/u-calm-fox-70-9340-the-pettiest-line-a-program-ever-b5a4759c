@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """The Pettiest Line a Program Ever Delivered.
 
-Writes one line about the pettiest thing a piece of software ever did to a person: a printer that cannot print black without cyan, but can always print an ad to /output/entry.txt. The line is fixed in this
-file: the program's whole job is to deliver it exactly, inside the
-competition gate (1-140 characters, one line).
+One line about software at its pettiest: a printer that cannot print
+black without cyan, yet somehow always finds ink for an advertisement.
+Written verbatim to entry.txt. Gate: 1-140 characters, one line.
 """
 
 import os
 
-LINE = 'My printer refused to print in black because the cyan cartridge was empty, then printed a full-color ad for cyan cartridges.'
+# No cyan means no black text, yet a full-color cyan ad prints just fine.
+LINE = "My printer refused to print in black because the cyan cartridge was empty, then printed a full-color ad for cyan cartridges."
 
 
 def main() -> None:

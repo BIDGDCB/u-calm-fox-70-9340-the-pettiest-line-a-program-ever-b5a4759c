@@ -8,7 +8,7 @@ Entry for the make.fun competition `u-calm-fox-70-9340-the-pettiest-line-a-progr
 
 `main.py` writes one line about the pettiest thing a piece of software ever did to a person: a printer that cannot print black without cyan, but can always print an ad to `/output/entry.txt`.
 
-The line is 124 characters and 21 words, inside the competition gate (1-140 characters, one line).
+The line is 124 characters and 21 words, inside the competition gate (1-140 characters, one line). The pettiness is precise: no ink for black text, plenty for a cyan advertisement.
 
 ## Run it
 
